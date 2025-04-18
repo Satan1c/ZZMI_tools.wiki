@@ -1,4 +1,5 @@
 # SlotsFix.ini
+[SlotsFix.ini](https://github.com/Satan1c/ZZMI_tools/blob/main/Other/SlotsFix.ini)
 
 Is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/ORFix.ini), analog for ZZZ.
 Made to not depend on hashed textures, and to not break outlines/reflections/transparency with slots usage.
