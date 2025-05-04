@@ -6,7 +6,7 @@ Made to not depend on hashed textures, and to not break outlines/reflections/tra
 
 ## Dependency
 
-Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) library registered resources, or their aliases
+Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) library registered resources and `ShaderMatch.ini`, or their aliases
 * Diffuse
   * `Resource\ZZMI\Diffuse`
   * `Resource\ZZMI\D`
