@@ -6,7 +6,7 @@ Made to not depend on hashed textures, and to not break outlines/reflections/tra
 
 ## Dependency
 
-Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) library registered resources and `ShaderMatch.ini`, or their aliases
+Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) `Resources.ini` with registered resources, or their aliases
 * Diffuse
   * `Resource\ZZMI\Diffuse`
   * `Resource\ZZMI\D`
@@ -20,7 +20,9 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) library reg
   * `Resource\ZZMI\MaterialMap`
   * `Resource\ZZMI\M`
 
-and `CommandList\ZZMI\SetTextures`, or `CommandList\ZZMI\SetTex`, to execute
+`ShaderMatch.ini` for shaders detection
+
+`CommandList\ZZMI\SetTextures`, or `CommandList\ZZMI\SetTex`, to execute
 
 ## Usage in mod .ini
 
