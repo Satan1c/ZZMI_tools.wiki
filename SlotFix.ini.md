@@ -26,6 +26,9 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) `Resources.
 
 ## Usage in mod .ini
 
+> [!CAUTION]
+> Pass your resources with `ref ` flag as presented below, to avoid performance impact.
+
 Should be placed in IB section
 ```ini
 [TextureOverridePartIB]
