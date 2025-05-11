@@ -19,6 +19,9 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package) `Resources.
 * MaterialMap
   * `Resource\ZZMI\MaterialMap`
   * `Resource\ZZMI\M`
+* GlowMap
+  * `Resource\ZZMI\GlowMap`
+  * `Resource\ZZMI\G`
 
 `ShaderMatch.ini` for shaders detection
 
