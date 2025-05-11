@@ -85,3 +85,7 @@ run = CommandList\ZZMI\SetTextures
 
 drawindexed = 246, 123, 0
 ```
+
+> [!TIP]
+> to avoid stutters, enable shader cache in d3dx.ini, or with own d3dx overrides
+> by `cache_shaders = 1` option
