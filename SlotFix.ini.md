@@ -87,5 +87,5 @@ drawindexed = 246, 123, 0
 ```
 
 > [!TIP]
-> to avoid stutters, enable shader cache in d3dx.ini, or with own d3dx overrides
-> by `cache_shaders = 1` option
+> to prevent shaders re-match after restart, you can enable shader cache 
+> in d3dx.ini, or with own d3dx overrides by `cache_shaders = 1` option
