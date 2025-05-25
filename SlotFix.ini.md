@@ -108,7 +108,8 @@ ps-t3 = Resource.BodyA.Diffuse
 ps-t4 = Resource.BodyA.NormalMap
 ps-t5 = Resource.BodyA.LightMap
 ps-t6 = Resource.BodyA.MaterialMap
-ps-t9 = null
+ps-t9 = Resource.BodyA.GlowMap
+; ps-t9 = null
 
 ; Soldier0HairA
 	; BackBottom
@@ -150,4 +151,4 @@ ps-t3-6 slots, are used by 'Diffuse' shader, and as you can see textures are sam
 Slots | `null`ed t9 | During swap
 ![3](https://github.com/user-attachments/assets/6e809011-bb5d-47a5-87bc-e298386c7c32)
 
-By default 'Glow' shader expects to get glow texture is in t9 slot, so to hide wrongly aligned texture you can `null` it with `ps-t9 = null`, but it will remove glow completely, but only until you do swap since 'Glow' shader using different slots order in swap.
+By default 'Glow' shader expects to get glow texture is in t9 slot, so to hide wrongly aligned texture you can `null` it with `ps-t9 = null` to remove it completely, or place correctly aligned GloaMap, but only until you do swap since 'Glow' shader using different slots order in swap.
