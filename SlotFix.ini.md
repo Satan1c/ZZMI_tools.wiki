@@ -97,12 +97,6 @@ Slots provide easy texture replacement, and removes first-load issue, when modde
 
 SlotFix brings slots replacement, but without slots issues, as if you were using hashes
 
-### Outlines
-OG | Slots | SlotFix
-![1](https://github.com/user-attachments/assets/bfa8d046-ed74-4819-8248-31b73ddd11e0)
-
-ps-t3-6 slots, are used by 'Diffuse' shader, and as you can see textures are same fine, but 'Outline' shader using different slots order, so DIffuse textiure in ps-t3 slot will break it, SlotFix is re-ordering textures into correct slots, to prevent that
-
 Before
 ```ini
 [TextureOverride Soldier0 HairA]
@@ -141,5 +135,20 @@ run = CommandList\ZZMI\SetTextures
 	drawindexed = . . .
 ```
 
+### Outlines
+OG | Slots | SlotFix
+![1](https://github.com/user-attachments/assets/bfa8d046-ed74-4819-8248-31b73ddd11e0)
+
+ps-t3-6 slots, are used by 'Diffuse' shader, and as you can see textures are same fine, but 'Outline' shader using different slots order, so Diffuse texture in ps-t3 slot will breaks it.
+
 ### Textures in censorship
+OG | Slots | SlotFix
+![2](https://github.com/user-attachments/assets/84f7a5d4-47bb-459e-9677-e3fc9670b0b2)
+
+ps-t3-6 slots, are used by 'Diffuse' shader, and as you can see textures are same fine, but 'Diffuse' shader in censorship using different slots order, so LightMap texture in ps-t5 slot, and MaterialMap in ps-t6, breaks it.
+
 ### Battle glow
+Slots | `null`ed t9 | During swap
+![3](https://github.com/user-attachments/assets/6e809011-bb5d-47a5-87bc-e298386c7c32)
+
+By default 'Glow' shader expects to get glow texture is in t9 slot, so to hide wrongly aligned texture you can `null` it with `ps-t9 = null`, but it will remove glow completely, but only until you do swap since 'Glow' shader using different slots order in swap.
