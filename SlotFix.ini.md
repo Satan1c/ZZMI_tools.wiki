@@ -89,3 +89,9 @@ drawindexed = 246, 123, 0
 > [!TIP]
 > to prevent shaders re-match after restart, you can enable shader cache 
 > in d3dx.ini, or with own d3dx overrides by `cache_shaders = 1` option
+
+## Mod example of SlotFix usage
+
+### Outlines
+### Textures in censorship
+### Battle glow
