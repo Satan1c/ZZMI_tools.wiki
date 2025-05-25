@@ -103,5 +103,43 @@ OG | Slots | SlotFix
 
 ps-t3-6 slots, are used by 'Diffuse' shader, and as you can see textures are same fine, but 'Outline' shader using different slots order, so DIffuse textiure in ps-t3 slot will break it, SlotFix is re-ordering textures into correct slots, to prevent that
 
+Before
+```ini
+[TextureOverride Soldier0 HairA]
+hash = 217ec790
+match_first_index = 0
+ib = ResourceSoldier0HairAIB
+
+ps-t3 = Resource.BodyA.Diffuse
+ps-t4 = Resource.BodyA.NormalMap
+ps-t5 = Resource.BodyA.LightMap
+ps-t6 = Resource.BodyA.MaterialMap
+;ps-t9 = Resource.BodyA.GlowMap
+ps-t9 = null
+
+; Soldier0HairA
+	; BackBottom
+	drawindexed = . . .
+```
+
+After
+```ini
+[TextureOverride Soldier0 HairA]
+hash = 217ec790
+match_first_index = 0
+ib = ResourceSoldier0HairAIB
+
+Resource\ZZMI\Diffuse = ref Resource.BodyA.Diffuse
+Resource\ZZMI\NormalMap = ref Resource.BodyA.NormalMap
+Resource\ZZMI\LightMap = ref Resource.BodyA.LightMap
+Resource\ZZMI\MaterialMap = ref Resource.BodyA.MaterialMap
+Resource\ZZMI\GlowMap = ref Resource.BodyA.GlowMap
+run = CommandList\ZZMI\SetTextures
+
+; Soldier0HairA
+	; BackBottom
+	drawindexed = . . .
+```
+
 ### Textures in censorship
 ### Battle glow
