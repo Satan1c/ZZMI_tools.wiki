@@ -1,4 +1,4 @@
-# SlotFix.ini
+# SlotFix
 [SlotFix.ini](https://github.com/Satan1c/ZZMI_tools/blob/main/Other/SlotFix.ini)
 
 Is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/ORFix.ini), analog for ZZZ.
