@@ -91,7 +91,16 @@ drawindexed = 246, 123, 0
 > in d3dx.ini, or with own d3dx overrides by `cache_shaders = 1` option
 
 ## Mod example of SlotFix usage
+Ususally textures replaced by hashes, that prevents any weird behaviours, but sometimes you can find mods with `ps-t3`/`4`/`5`/`6` slots.
+Slots provide easy texture replacement, and removes first-load issue, when modded textures won't appear immediately, but breaks a lot more things, and may add constant stutters.
+
+SlotFix brings slots replacement, but without slots issues, as if you were using hashes
 
 ### Outlines
+OG | Slots | SlotFix
+![1](https://github.com/user-attachments/assets/bfa8d046-ed74-4819-8248-31b73ddd11e0)
+
+ps-t3-6 slots, are used by 'Diffuse' shader, and as you can see textures are same fine, but 'Outline' shader using different slots order, so DIffuse textiure in ps-t3 slot will break it, SlotFix is re-ordering textures into correct slots, to prevent that
+
 ### Textures in censorship
 ### Battle glow
