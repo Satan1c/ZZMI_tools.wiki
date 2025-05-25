@@ -108,7 +108,6 @@ ps-t3 = Resource.BodyA.Diffuse
 ps-t4 = Resource.BodyA.NormalMap
 ps-t5 = Resource.BodyA.LightMap
 ps-t6 = Resource.BodyA.MaterialMap
-;ps-t9 = Resource.BodyA.GlowMap
 ps-t9 = null
 
 ; Soldier0HairA
