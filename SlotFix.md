@@ -91,7 +91,7 @@ drawindexed = 246, 123, 0
 > in d3dx.ini, or with own d3dx overrides by `cache_shaders = 1` option
 
 > [!TIP]
-> if mod don't have NormalMp, or don't have adapted NormalMap, you can use ZZMI included one, `Flat NormalMap - `Resource\ZZMIv1\FlatNormapMap``
+> if mod don't have NormalMp, or don't have adapted NormalMap, you can use ZZMI included one, `Resource\ZZMIv1\FlatNormapMap`
 
 ## Mod example of SlotFix usage
 Ususally textures replaced by hashes, that prevents any weird behaviours, but sometimes you can find mods with `ps-t3`-`6` slots.
