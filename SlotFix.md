@@ -75,7 +75,7 @@ match_first_index = 322
  . . .
 ```
 
-You can also make use of this for multiple textures changes in a single override.
+You can also make use of this for multiple texture changes in a single override.
 ```ini
 Resource\ZZMI\Diffuse = ref ResourcePartADiffuse
 Resource\ZZMI\NormalMap = ref ResourcePartANormalMap
@@ -99,7 +99,7 @@ drawindexed = 246, 123, 0
 > in d3dx.ini, or with your own d3dx override file, by setting `cache_shaders = 1` in the correct section
 
 > [!TIP]
-> If the mod doesn't have a NormalMap, or doesn't have an adapted NormalMap, you can use the one included with the ZZMI Package, `Resource\ZZMIv1\FlatNormapMap`
+> If the mod doesn't have a NormalMap, or doesn't have an adapted NormalMap, you can use the one included with the ZZMI Package, `Resource\ZZMIv1\FlatNormalMap`
 
 ## More concrete example of SlotFix usage
 Usually textures are replaced by hashes which prevents any weird behaviour, but sometimes you can find mods with `ps-t3`-`t6` slots being used instead.
@@ -108,7 +108,7 @@ Slots provide easy texture replacement and remove the first-load issue where mod
 
 SlotFix allows mod authors to make use of slot replacement, but without the issues encountered with using slots, as if you were using hashes instead.
 
-Before
+Before, with only slots
 ```ini
 [TextureOverride Soldier0 HairA]
 hash = 217ec790
@@ -127,7 +127,35 @@ ps-t9 = Resource.BodyA.GlowMap
 	drawindexed = . . .
 ```
 
-After
+Before, with hashes (and some slots)
+```ini
+[TextureOverride Soldier0 HairA]
+hash = 217ec790
+match_first_index = 0
+ib = ResourceSoldier0HairAIB
+
+ps-t4 = Resource.BodyA.NormalMap
+ps-t9 = Resource.BodyA.GlowMap
+; ps-t9 = null
+
+; Soldier0HairA
+	; BackBottom
+	drawindexed = . . .
+
+[TextureOverride Soldier0 HairA Diffuse]
+hash = . . .
+this = Resource.BodyA.Diffuse
+
+[TextureOverride Soldier0 HairA LightMap]
+hash = . . .
+this = Resource.BodyA.LightMap
+
+[TextureOverride Soldier0 HairA MaterialMap]
+hash = . . .
+this = Resource.BodyA.MaterialMap
+```
+
+After (using SlotFix)
 ```ini
 [TextureOverride Soldier0 HairA]
 hash = 217ec790
