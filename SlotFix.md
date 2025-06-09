@@ -115,11 +115,11 @@ hash = 217ec790
 match_first_index = 0
 ib = ResourceSoldier0HairAIB
 
-ps-t3 = Resource.BodyA.Diffuse
-ps-t4 = Resource.BodyA.NormalMap
-ps-t5 = Resource.BodyA.LightMap
-ps-t6 = Resource.BodyA.MaterialMap
-ps-t9 = Resource.BodyA.GlowMap
+ps-t3 = Resource.HairA.Diffuse
+ps-t4 = Resource.HairA.NormalMap
+ps-t5 = Resource.HairA.LightMap
+ps-t6 = Resource.HairA.MaterialMap
+ps-t9 = Resource.HairA.GlowMap
 ; ps-t9 = null
 
 ; Soldier0HairA
@@ -134,8 +134,8 @@ hash = 217ec790
 match_first_index = 0
 ib = ResourceSoldier0HairAIB
 
-ps-t4 = Resource.BodyA.NormalMap
-ps-t9 = Resource.BodyA.GlowMap
+ps-t4 = Resource.HairA.NormalMap
+ps-t9 = Resource.HairA.GlowMap
 ; ps-t9 = null
 
 ; Soldier0HairA
@@ -144,15 +144,15 @@ ps-t9 = Resource.BodyA.GlowMap
 
 [TextureOverride Soldier0 HairA Diffuse]
 hash = . . .
-this = Resource.BodyA.Diffuse
+this = Resource.HairA.Diffuse
 
 [TextureOverride Soldier0 HairA LightMap]
 hash = . . .
-this = Resource.BodyA.LightMap
+this = Resource.HairA.LightMap
 
 [TextureOverride Soldier0 HairA MaterialMap]
 hash = . . .
-this = Resource.BodyA.MaterialMap
+this = Resource.HairA.MaterialMap
 ```
 
 After (using SlotFix)
@@ -162,11 +162,11 @@ hash = 217ec790
 match_first_index = 0
 ib = ResourceSoldier0HairAIB
 
-Resource\ZZMI\Diffuse = ref Resource.BodyA.Diffuse
-Resource\ZZMI\NormalMap = ref Resource.BodyA.NormalMap
-Resource\ZZMI\LightMap = ref Resource.BodyA.LightMap
-Resource\ZZMI\MaterialMap = ref Resource.BodyA.MaterialMap
-Resource\ZZMI\GlowMap = ref Resource.BodyA.GlowMap
+Resource\ZZMI\Diffuse = ref Resource.HairA.Diffuse
+Resource\ZZMI\NormalMap = ref Resource.HairA.NormalMap
+Resource\ZZMI\LightMap = ref Resource.HairA.LightMap
+Resource\ZZMI\MaterialMap = ref Resource.HairA.MaterialMap
+Resource\ZZMI\GlowMap = ref Resource.HairA.GlowMap
 run = CommandList\ZZMI\SetTextures
 
 ; Soldier0HairA
