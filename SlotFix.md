@@ -27,7 +27,7 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package)'s `Resource
   * `Resource\ZZMI\GlowMap`
   * `Resource\ZZMI\G`
 
-and `ShaderMatch.ini` for detection of shaders.
+and `Matches.ini` for detection of shaders.
 
 Use `run = CommandList\ZZMI\SetTextures` or `run = CommandList\ZZMI\SetTex` after setting your resources to execute.
 
