@@ -27,7 +27,7 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package)'s `Resource
   * `Resource\ZZMI\GlowMap`
   * `Resource\ZZMI\G`
 
-and `Matches.ini` for detection of shaders.
+`Matches.ini` for detection of shaders, and `SlotFix.ini` to perform the operation of setting textures to the correct slots.
 
 Use `run = CommandList\ZZMI\SetTextures` or `run = CommandList\ZZMI\SetTex` after setting your resources to execute.
 
