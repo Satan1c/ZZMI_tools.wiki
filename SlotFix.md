@@ -3,6 +3,9 @@
 
 This is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/ORFix.ini) analog for ZZZ. It was made so that when modding ZZZ you no longer need to depend on hashed textures and to not break outlines/reflections/transparency with slots usage.
 
+> [!IMPORTANT]
+> This library included in [ZZMI Package](https://github.com/leotorrez/ZZMI-Package), avoid duplicates of it in Mods folder.
+
 ## Terminology
 
 * **Slots** refer to things like `ps-t4`
