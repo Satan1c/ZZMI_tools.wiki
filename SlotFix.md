@@ -5,6 +5,7 @@ This is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/
 
 <details>
 <summary>Support list</summary>
+
 Texture placement; regular and in censorship.
 - [x] Characters
   - [x] Diffuse, NormalMap, LightMap, MaterialMap
@@ -28,9 +29,9 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package)'s `Resource
 <details>
 <summary>Resources list</summary>
 
-- Diffuse
-  - `Resource\ZZMI\Diffuse`
-  - `Resource\ZZMI\D`
+* Diffuse
+  * `Resource\ZZMI\Diffuse`
+  * `Resource\ZZMI\D`
 * NormalMap
   * `Resource\ZZMI\NormalMap`
   * `Resource\ZZMI\N`
