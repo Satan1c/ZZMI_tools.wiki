@@ -194,7 +194,7 @@ Resource\ZZMI\Diffuse = ref Resource.HairA.Diffuse
 Resource\ZZMI\NormalMap = ref Resource.HairA.NormalMap
 Resource\ZZMI\LightMap = ref Resource.HairA.LightMap
 Resource\ZZMI\MaterialMap = ref Resource.HairA.MaterialMap
-Resource\ZZMI\GlowMap = ref Resource.HairA.GlowMap
+Resource\ZZMI\WengineFx = ref Resource.HairA.GlowMap
 run = CommandList\ZZMI\SetTextures
 
 ; Soldier0HairA
