@@ -3,6 +3,20 @@ This is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/
 > [!IMPORTANT]
 > This library included in [ZZMI Package](https://github.com/leotorrez/ZZMI-Package), avoid duplicates of it in Mods folder.
 
+<details>
+<summary>Support list</summary>
+Texture placement; regular and in censorship.
+- [x] Characters
+  - [x] Diffuse, NormalMap, LightMap, MaterialMap
+  - [x] GlowMap, WengineFx
+- [x] Weapons
+  - [x] Diffuse, NormalMap, LightMap, MaterialMap
+  - [ ] GlowMap, WengineFx; untested
+- [x] World objects; partialy tested, majority of objects will work
+  - [x] Diffuse, NormalMap, LightMap
+
+</details>
+
 ## Terminology
 
 * **Slots** refer to things like `ps-t4`
@@ -11,6 +25,8 @@ This is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/
 ## Dependency
 
 Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package)'s `Resources.ini` with registered resources, or their aliases
+<details>
+<summary>Resources list</summary>
 * Diffuse
   * `Resource\ZZMI\Diffuse`
   * `Resource\ZZMI\D`
@@ -26,6 +42,12 @@ Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package)'s `Resource
 * GlowMap
   * `Resource\ZZMI\GlowMap`
   * `Resource\ZZMI\G`
+* WengineFx
+  * `Resource\ZZMI\WengineFx`
+  * `Resource\ZZMI\W`
+
+Some characters have Glow effects without requirement to have signature w-engine, those effects will use GlowMap, and those only available with signature w-engine use WengineFx.
+</details>
 
 `Matches.ini` for detection of shaders, and `SlotFix.ini` to perform the operation of setting textures to the correct slots.
 
