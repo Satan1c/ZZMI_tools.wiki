@@ -27,9 +27,10 @@ Texture placement; regular and in censorship.
 Depends on [ZZMI Package](https://github.com/leotorrez/ZZMI-Package)'s `Resources.ini` with registered resources, or their aliases
 <details>
 <summary>Resources list</summary>
-* Diffuse
-  * `Resource\ZZMI\Diffuse`
-  * `Resource\ZZMI\D`
+
+- Diffuse
+  - `Resource\ZZMI\Diffuse`
+  - `Resource\ZZMI\D`
 * NormalMap
   * `Resource\ZZMI\NormalMap`
   * `Resource\ZZMI\N`
