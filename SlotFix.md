@@ -15,6 +15,8 @@ Texture placement; regular and in censorship.
   - [ ] `GlowMap`, `WengineFx`; untested
 - [x] **World objects**; partialy tested, majority of objects will work
   - [x] `Diffuse`, `NormalMap`, `LightMap`
+- [x] **Characters**
+  - [x] `Diffuse`, `NormalMap`, `LightMap`, `MaterialMap`; partialy tested
 
 </details>
 
