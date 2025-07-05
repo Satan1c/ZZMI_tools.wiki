@@ -7,14 +7,14 @@ This is an [ORFix.ini](https://github.com/leotorrez/LeoTools/blob/main/releases/
 <summary>Support list</summary>
 
 Texture placement; regular and in censorship.
-- [x] Characters
-  - [x] Diffuse, NormalMap, LightMap, MaterialMap
-  - [x] GlowMap, WengineFx
-- [x] Weapons
-  - [x] Diffuse, NormalMap, LightMap, MaterialMap
-  - [ ] GlowMap, WengineFx; untested
-- [x] World objects; partialy tested, majority of objects will work
-  - [x] Diffuse, NormalMap, LightMap
+- [x] **Characters**
+  - [x] `Diffuse`, `NormalMap`, `LightMap`, `MaterialMap`
+  - [x] `GlowMap`, `WengineFx`
+- [x] **Weapons**
+  - [x] `Diffuse`, `NormalMap`, `LightMap`, `MaterialMap`
+  - [ ] `GlowMap`, `WengineFx`; untested
+- [x] **World objects**; partialy tested, majority of objects will work
+  - [x] `Diffuse`, `NormalMap`, `LightMap`
 
 </details>
 
