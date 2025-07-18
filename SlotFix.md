@@ -75,8 +75,7 @@ Next you will find another Texture Override section that should have the same `h
 hash = . . .
 match_first_index = 0
 
-; optional if only modding with SlotFix
-; needed only if you still need to mod some textures by hash
+; remove, to avoid SlotFix format detection
 run = CommandListSkinTexture
 
 ib = ResourcePartAIB
@@ -99,6 +98,11 @@ hash = . . .
 match_first_index = 322
 
  . . .
+
+; remove, to avoid SlotFix format detection
+[TextureOverridePartADiffuse]
+hash = . . .
+this = ResourcePartADiffuse
 ```
 
 You can also make use of this for multiple texture changes in a single override.
