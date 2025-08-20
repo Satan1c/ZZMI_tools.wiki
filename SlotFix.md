@@ -75,7 +75,7 @@ Next you will find another Texture Override section that should have the same `h
 hash = . . .
 match_first_index = 0
 
-; remove, to avoid SlotFix format detection
+; optional, if you need to place some textures by hash
 run = CommandListSkinTexture
 
 ib = ResourcePartAIB
