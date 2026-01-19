@@ -57,7 +57,6 @@ if DRAW_TYPE == 1
 	vb0 = ResourceJaneHairPosition
 	draw = 13372, 0
 endif
-$active = 1
 
 [TextureOverrideJaneArmsBlend]
 hash = d06a9206
@@ -67,7 +66,6 @@ if DRAW_TYPE == 1
 	vb0 = ResourceJaneHairPosition
 	draw = 13372, 0
 endif
-$active = 1
 ```
 
 ### Texcoord
