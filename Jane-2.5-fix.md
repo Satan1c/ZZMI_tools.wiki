@@ -248,12 +248,14 @@ run = CommandList\ZZMI\SetTextures
 If mod don't have separated `DrawIndexed` calls, then you need to calculate it by yourself, there brief description on how to do that.
 
 `DrawIndexed` = `index_count`, `first_index`, `vertex_offset`
+
 In case of `auto` usage, `first_index` will be 0, and to get `index_count` divide "size" of .ib buffer by 4
 
 <details>
 <summary>Arguments description</summary>
 
 `IB` - is "Index" "Buffer", buffer of indexes used to pick data from `VB`s, and represents a list/array of Int32 numbers.
+
 Used to draw polys, aka tris, made from drawing of 3 indexes, that's why `index_count` & `first_index` values should be multiples of 3
 
 - `index_count` - amount of indexes to draw
