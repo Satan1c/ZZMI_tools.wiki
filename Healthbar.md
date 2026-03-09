@@ -20,8 +20,8 @@ elif $draw_type == 1
 endif
 ```
 
-## Use variable related to it. Character variable represents hp % value in range 0-1
-
+## Use variable related to it.
+Character variable represents hp % value in range 0-1
 ```ini
 [TextureOverride Anby HairA]
 hash = 5c0240db
