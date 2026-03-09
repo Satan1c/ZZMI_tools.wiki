@@ -1,6 +1,6 @@
 Remade of [Healthbar](https://gamebanana.com/mods/547423) library, extended with new characters and tracking of all 3 characters hp
 
-# Usage is simple as:
+# Usage:
 
 ## Add `run = CommandList\Healthbar\RequestUpdate` in character Blend
 
