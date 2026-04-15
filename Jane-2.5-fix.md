@@ -10,7 +10,7 @@ Current page will explain process of Jane cope fix, proper fix is mod re-export.
 ## Used materials
 - As example mods was taken Exce mod [exce_-_jane_doe_regular_.zip](https://gamebanana.com/mods/download/550118#FileInfo_1344694)
 - [hash updater](https://github.com/Satan1c/ZZMI_tools/releases/tag/2.4) with `PlayerCharacterData.json` data for [2.5](https://github.com/Satan1c/ZZMI_tools/releases/download/2.5/PlayerCharacterData.json) game version
-- [Jane.remapper](https://github.com/Satan1c/ZZMI_tools/releases/download/2.5)
+- [Jane.remapper](https://github.com/Satan1c/ZZMI_tools/releases/tag/2.5)
 
 
 # Step 1
