@@ -8,12 +8,11 @@ Remade of [Healthbar](https://gamebanana.com/mods/547423) library, extended with
 [TextureOverride Anby Hair Blend]
 hash = 313933a0
 handling = skip
-local $draw_type = DRAW_TYPE
-if $draw_type == 2 || $draw_type == 4
+if DRAW_TYPE == 2 || DRAW_TYPE == 4
 	vb1 = Resource.Hair.Texcoord
 	vb2 = Resource.Hair.Blend
+elif DRAW_TYPE == 1
 	run = CommandList\Healthbar\RequestUpdate
-elif $draw_type == 1
 	vb0 = Resource.Hair.Position
 	vb2 = Resource.Hair.Blend
 	Draw = 321, 0
