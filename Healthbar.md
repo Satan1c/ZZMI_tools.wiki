@@ -11,6 +11,7 @@ handling = skip
 if DRAW_TYPE == 2 || DRAW_TYPE == 4
 	vb1 = Resource.Hair.Texcoord
 	vb2 = Resource.Hair.Blend
+	CheckTextureOverride = ib
 elif DRAW_TYPE == 1
 	run = CommandList\Healthbar\RequestUpdate
 	vb0 = Resource.Hair.Position
