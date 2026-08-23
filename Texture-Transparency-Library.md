@@ -34,7 +34,7 @@ run = CommandList\TTL\Draw
 
 * `$\TTL\_3` - vertex offset
   * by default: `0`
-* `Resource\TTL\TransparencyTex` - mask, determine what parts will be affected
+* `Resource\TTL\TransparencyTex` - mask, determines which parts of mesh will be affected
 * `$\TTL\alpha` - determines how transparency intensity
   * by default: `0.5`
   * valid value range: `0.0` -> `1.0`
