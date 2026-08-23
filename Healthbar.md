@@ -1,4 +1,7 @@
-Remade of [Healthbar](https://gamebanana.com/mods/547423) library, extended with new characters and tracking of all 3 characters hp
+Remake of [Healthbar](https://gamebanana.com/mods/547423) library, extended with new characters and tracking of all 3 characters hp
+
+> [!IMPORTANT]
+> This library included in [ZZMI Package](https://github.com/leotorrez/ZZMI-Package), avoid duplicates of it in Mods folder.
 
 # Usage:
 
