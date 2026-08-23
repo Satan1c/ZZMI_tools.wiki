@@ -2,6 +2,6 @@
 
 [Healthbar](https://github.com/Satan1c/ZZMI_tools/wiki/Healthbar) - library to utilize health amount of characters in team, for mods logic
 
-[TTL](https://gamebanana.com/mods/697779) - Texture Transparency Library
+[TTL](https://gamebanana.com/mods/697779) - Texture Transparency Library, library for ZZMI for making transparent or semi-transparent materials
 
 [Jane 2.5 fix page](https://github.com/Satan1c/ZZMI_tools/wiki/Jane-2.5-fix) - brief description of an advanced way to fix Jane mods after 2.5 update
