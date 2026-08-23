@@ -80,8 +80,8 @@ format = R32G32B32A32_FLOAT
 array = 2
 ```
 
-* [0].x - is valid, 0/1
-* [0].y - ABI version
-* [1]
-  * xy - screen xy position
-  * zw - width height
+* `[0].x` - is valid, 0/1
+* `[0].y` - ABI version
+* `[1]`
+  * `x` `y` - screen `x` `y` position
+  * `z` `w` - width height
