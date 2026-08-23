@@ -3,6 +3,8 @@ Library for ZZMI for making transparent or semi-transparent materials
 > [!IMPORTANT]
 > This library included in [ZZMI Package](https://github.com/leotorrez/ZZMI-Package), avoid duplicates of it in Mods folder.
 
+# Main transparency part
+
 ## Example
 
 ```ini
@@ -45,3 +47,41 @@ run = CommandList\TTL\Draw
   * `0` - default, `1` - inverted
   * default: `0` -> `255` increases transparency
 
+# UI Placement resources
+
+Generates buffer with object RT boundaries
+
+## Example
+
+```ini
+[TextureOverrideCharacterComponentPart]
+hash = 0a1b2c3d
+match_first_index = 0
+match_index_count = 123
+
+ib = ResourceCharacterComponentPartIB
+
+run = CommandList\TTL\RequestUIPlacement
+; Resource or any shader slot
+ResourceMyPlacement = copy Resource\TTL\UIPlacement
+
+[ResourceMyPlacement]
+type = Buffer
+format = R32G32B32A32_FLOAT
+array = 2
+```
+
+### Data layout
+
+```ini
+[ResourceUIPlacement]
+type = RWBuffer
+format = R32G32B32A32_FLOAT
+array = 2
+```
+
+* [0].x - is valid, 0/1
+* [0].y - ABI version
+* [1]
+  * xy - screen xy position
+  * zw - width height
