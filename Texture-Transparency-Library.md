@@ -1,3 +1,8 @@
+Library for ZZMI for making transparent or semi-transparent materials
+
+> [!IMPORTANT]
+> This library included in [ZZMI Package](https://github.com/leotorrez/ZZMI-Package), avoid duplicates of it in Mods folder.
+
 ## Example
 
 ```ini
