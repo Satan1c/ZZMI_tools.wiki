@@ -33,10 +33,13 @@ Should looks like that:
 [TextureOverrideJaneHairBlend]
 hash = e42171df
 handling = skip
-vb2 = ResourceJaneHairBlend
-if DRAW_TYPE == 1
+if DRAW_TYPE == 2 || DRAW_TYPE == 4
+	vb1 = ResourceJaneHairTexcoord
+	vb2 = ResourceJaneHairBlend
+elif DRAW_TYPE == 1
 	vb0 = ResourceJaneHairPosition
-	draw = 13372, 0
+	vb2 = ResourceJaneHairBlend
+	Draw = 13372, 0
 endif
 ```
 
@@ -52,19 +55,25 @@ hashes can be obtained in [leotorrez](https://github.com/leotorrez/ZZ-Model-Impo
 [TextureOverrideJaneHairBlend]
 hash = e42171df
 handling = skip
-vb2 = ResourceJaneHairBlend
-if DRAW_TYPE == 1
+if DRAW_TYPE == 2 || DRAW_TYPE == 4
+	vb1 = ResourceJaneHairTexcoord
+	vb2 = ResourceJaneHairBlend
+elif DRAW_TYPE == 1
 	vb0 = ResourceJaneHairPosition
-	draw = 13372, 0
+	vb2 = ResourceJaneHairBlend
+	Draw = 13372, 0
 endif
 
 [TextureOverrideJaneArmsBlend]
 hash = d06a9206
 handling = skip
-vb2 = ResourceJaneArmsBlend
-if DRAW_TYPE == 1
+if DRAW_TYPE == 2 || DRAW_TYPE == 4
+	vb1 = ResourceJaneHairTexcoord
+	vb2 = ResourceJaneArmsBlend
+elif DRAW_TYPE == 1
 	vb0 = ResourceJaneHairPosition
-	draw = 13372, 0
+	vb2 = ResourceJaneArmsBlend
+	Draw = 13372, 0
 endif
 ```
 
