@@ -38,7 +38,7 @@ run = CommandList\TTL\Draw
   * by default: `0`
 * `Resource\TTL\TransparencyTex` - mask, determines which parts of mesh will be affected
 * `$\TTL\alpha` - determines transparency intensity
-  * by default: `0.5`
+  * by default: `0.35`
   * valid value range: `0.0` -> `1.0`
 * `$\TTL\mask_channel` - determines which channel of mask will be used
   * by default: `0` == Red channel
